@@ -54,7 +54,9 @@ function layout({ title, description, canonicalPath, keywords = SITE.keywords, a
   <meta property="og:title" content="${title}" />
   <meta property="og:description" content="${description}" />
   <meta property="og:url" content="${canonical}" />
+  <meta property="og:image" content="${SITE.url}/assets/og-cover.svg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="${base}assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -201,9 +203,9 @@ const homeBody = `
       <span class="live-pulse"></span>
       <span>2026 年 11 月三网晚高峰实测已更新 · 探针实时在线</span>
     </div>
-    <h1>2026 <span class="gradient-text">机场推荐与稳定专线机场排行榜</span><br/>实测晚高峰数据，拒绝云评测</h1>
+    <h1><span class="gradient-text">机场推荐</span>：2026稳定机场、性价比机场与选择指南</h1>
     <p class="lead">
-      梯子热（tizihot.club）专注 <strong>机场推荐 2026</strong>、<strong>稳定机场推荐</strong>、<strong>便宜机场推荐</strong>与<strong>IEPL 专线机场推荐</strong>。自费月付实测<strong>光年梯（光年梯机场/VPN/加速器/IP）</strong>、极连云、快狸、速界、边缘节点、可信云 6 大稳健梯子。
+      这是一份持续实测更新的<strong>2026机场推荐指南</strong>：专注<strong>稳定机场选择</strong>、<strong>性价比机场</strong>与<strong>机场品牌评测</strong>，涵盖<strong>机场套餐对比</strong>、IEPL/IPLC <strong>线路类型分析</strong>及 Clash、小火箭、Windows、Mac、Android、Linux <strong>客户端兼容知识</strong>，首推<strong>光年梯（光年梯机场/VPN/加速器/IP）</strong>与极连云、快狸、速界、边缘节点、可信云。
     </p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#leaderboard">查看 2026 实测天梯榜 ↓</a>
@@ -237,7 +239,7 @@ const homeBody = `
     <div class="section-head">
       <div>
         <span class="section-tag">INTERACTIVE BENCHMARK</span>
-        <h2>按你的真实场景，点一下看晚高峰实测表现</h2>
+        <h2>如何判断机场的稳定性与线路区别？</h2>
       </div>
     </div>
     <div class="sim-box">
@@ -262,7 +264,7 @@ const homeBody = `
     <div class="section-head">
       <div>
         <span class="section-tag">2026 TOP PICKS</span>
-        <h2>精选机场、VPN 与代理 IP 实测天梯榜</h2>
+        <h2>2026机场推荐与品牌选择指南</h2>
       </div>
       <a class="read-more" href="/airports/">进入完整导航筛选页 →</a>
     </div>
@@ -283,7 +285,7 @@ const homeBody = `
     <div class="section-head">
       <div>
         <span class="section-tag">SEO TOPIC HUB · 深度专题聚合</span>
-        <h2>按场景直达：梯子、Clash、小火箭、便宜按量、专线与 AI 解锁专题</h2>
+        <h2>性价比机场套餐价格与客户端兼容指南</h2>
       </div>
       <a class="read-more" href="/blog/">查看全部 11 篇长文 →</a>
     </div>
@@ -312,7 +314,7 @@ const homeBody = `
     <div class="section-head">
       <div>
         <span class="section-tag">FAQ & GEO ANSWERS</span>
-        <h2>常见问题快答（共收录 180+ 机场与梯子高频问答）</h2>
+        <h2>机场推荐常见问题</h2>
       </div>
       <a class="read-more" href="/faq/">进入完整 180+ 问答百科 →</a>
     </div>
@@ -334,12 +336,14 @@ fs.rmSync(DIST, { recursive: true, force: true });
 ensureDir(path.join(DIST, 'assets'));
 fs.copyFileSync(path.join(ROOT, 'src/assets/style.css'), path.join(DIST, 'assets/style.css'));
 fs.copyFileSync(path.join(ROOT, 'src/assets/app.js'), path.join(DIST, 'assets/app.js'));
+fs.copyFileSync(path.join(ROOT, 'src/assets/favicon.svg'), path.join(DIST, 'assets/favicon.svg'));
+fs.copyFileSync(path.join(ROOT, 'src/assets/og-cover.svg'), path.join(DIST, 'assets/og-cover.svg'));
 
 // Write Home
 writePage(
   'index.html',
   layout({
-    title: '2026 机场推荐与稳定专线机场排行榜（天梯榜）— 便宜/IEPL专线/光年梯实测 | 梯子热',
+    title: '机场推荐｜2026稳定机场、性价比机场与选择指南 - 梯子热 TiziHot',
     description: SITE.description,
     canonicalPath: '/',
     activeNav: 'home',
