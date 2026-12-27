@@ -18,7 +18,7 @@ const CARRIER_MATRIX_HTML = `
       </thead>
       <tbody>
         <tr>
-          <td><strong>#1 <a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯</a></strong></td>
+          <td><strong>#1 <a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯</a></strong></td>
           <td>深港/沪日 IEPL 独享专线</td>
           <td>28ms / 41ms</td>
           <td>680 Mbps</td>

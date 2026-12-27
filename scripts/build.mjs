@@ -1,4 +1,4 @@
-﻿import fs from 'node:fs';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE } from '../src/data/site.mjs';
@@ -646,7 +646,7 @@ writePage(
             <p style="margin:0;">1) 避开香港节点，锁定美/日/新/台高纯净度原生 IP；2) 关掉自动测速切换防止频繁跳区。实测首选 <strong>光年梯（光年梯IP 原生池）</strong> 或 <strong>极连云</strong>。</p>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a class="btn btn-primary" style="padding:10px 18px;font-size:0.86rem;" href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯原生IP官网 →</a>
+            <a class="btn btn-primary" style="padding:10px 18px;font-size:0.86rem;" href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯原生IP官网 →</a>
             <a class="btn btn-secondary" style="padding:10px 18px;font-size:0.86rem;" href="/blog/chatgpt-netflix-yuansheng-ip-jichang/">看防封分流教程</a>
           </div>
         </div>

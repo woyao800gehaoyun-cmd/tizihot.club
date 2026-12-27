@@ -1,4 +1,4 @@
-﻿export const PILLAR_B = [
+export const PILLAR_B = [
   {
     slug: 'pianyi-jichang-anliang-shiyong-2026',
     title: '2026 便宜机场推荐与按量计费/免费试用/优惠码避坑指南：月付、不限时流量包怎么选？',
@@ -23,7 +23,7 @@
       <h2>一、便宜稳定机场的合理价格底线是多少？</h2>
       <p>我在 <a href="/blog/bing-seo-proxy-survival-notes/">为什么小机场总跑路</a> 里算过线路成本：一条正规三网 BGP 中转或 IEPL 专线，每个月的带宽和落地机成本都是硬支出。所以在 2026 年：</p>
       <ul>
-        <li><strong>15 ~ 25 元/月</strong>：是<strong>高性价比机场推荐</strong>的黄金区间。这个价位既能避开恶性超售，又能买到晚高峰流畅看 4K、稳登 ChatGPT 的靠谱服务（比如 <a href="https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY" target="_blank" rel="noopener noreferrer sponsored">快狸</a> 18 元/月、<a href="https://everett7623.kosingaff.com//#/?code=4PQnpXx6" target="_blank" rel="noopener noreferrer sponsored">可信云</a> 16 元/月，以及 22 元起步就能用上 IEPL 专线的 <a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a>）。</li>
+        <li><strong>15 ~ 25 元/月</strong>：是<strong>高性价比机场推荐</strong>的黄金区间。这个价位既能避开恶性超售，又能买到晚高峰流畅看 4K、稳登 ChatGPT 的靠谱服务（比如 <a href="https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY" target="_blank" rel="noopener noreferrer sponsored">快狸</a> 18 元/月、<a href="https://everett7623.kosingaff.com//#/?code=4PQnpXx6" target="_blank" rel="noopener noreferrer sponsored">可信云</a> 16 元/月，以及 22 元起步就能用上 IEPL 专线的 <a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a>）。</li>
         <li><strong>低于 10 元/月还号称“无限流量专线”</strong>：99% 是超售严重的直连盘，或者准备收完一波年付就跑路的短命盘，建议直接绕道。</li>
       </ul>
 
@@ -31,7 +31,7 @@
       <ul>
         <li><strong>月付机场推荐（95% 用户的最优解）</strong>：试错成本最低，哪怕某天你换了宽带运营商或者出国旅游，随时可以停。首单永远只买月付，测满一个月满意再说。</li>
         <li><strong>按量计费机场 / 不限时流量包（小流量与备用神器）</strong>：如果你每个月只查查资料、偶尔用一下 AI，流量用不到 30GB，买月付每个月清零太浪费；或者你已经有了主力机场，想再备一条防断网的线路，买个<strong>不限时流量包</strong>能稳稳用大半年。</li>
-        <li><strong>大流量机场推荐（每月 400GB+）</strong>：每天刷 4K Netflix、挂软路由或拉大量数据集的用户，直接选 <a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯</a> 高配档或 <a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a> 的大流量月付套餐，算下来每 GB 单价反而更便宜。</li>
+        <li><strong>大流量机场推荐（每月 400GB+）</strong>：每天刷 4K Netflix、挂软路由或拉大量数据集的用户，直接选 <a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯</a> 高配档或 <a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a> 的大流量月付套餐，算下来每 GB 单价反而更便宜。</li>
         <li><strong>年付机场值得买吗？</strong>：只建议对运营稳健、你自己亲测超过 3 个月的头部主力在双十一/黑五等大促期叠加优惠码入手，绝不对陌生新机场买年付。</li>
       </ul>
 
@@ -44,7 +44,7 @@
       </ol>
 
       <h2>四、阿杰的高性价比实战搭配（抄作业版）</h2>
-      <p>想花最少的钱获得最稳的体验？推荐这套经得起考验的组合：<strong>主力月付选 <a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯</a>（¥22/月起，IEPL 专线 + 原生 IP 全能抗晚高峰）+ 备用选 <a href="https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY" target="_blank" rel="noopener noreferrer sponsored">快狸</a> 或 <a href="https://everett7623.kosingaff.com//#/?code=4PQnpXx6" target="_blank" rel="noopener noreferrer sponsored">可信云</a></strong>。详细参数对比请直接看 <a href="/airports/">2026 机场排行榜</a>，或用 <a href="/tools/">30 秒智能选梯工具</a> 按预算自动匹配。</p>
+      <p>想花最少的钱获得最稳的体验？推荐这套经得起考验的组合：<strong>主力月付选 <a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯</a>（¥22/月起，IEPL 专线 + 原生 IP 全能抗晚高峰）+ 备用选 <a href="https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY" target="_blank" rel="noopener noreferrer sponsored">快狸</a> 或 <a href="https://everett7623.kosingaff.com//#/?code=4PQnpXx6" target="_blank" rel="noopener noreferrer sponsored">可信云</a></strong>。详细参数对比请直接看 <a href="/airports/">2026 机场排行榜</a>，或用 <a href="/tools/">30 秒智能选梯工具</a> 按预算自动匹配。</p>
     `
   },
   {
@@ -70,7 +70,7 @@
         <li><strong>直连机场（含普通直连与 CN2 GIA 直连）</strong>：相当于开私家车走普通国道出国。普通直连晚高峰堵成停车场，丢包严重；<strong>CN2 GIA</strong> 是电信的高端精品直连，速度不错但价格死贵、带宽小，且对移动/联通用户并不算最友好。</li>
         <li><strong>BGP 中转机场</strong>：相当于先上国内多线高速枢纽（BGP 机房），再由机房统一走优化通道出国。无论你家里是电信、联通还是移动，连国内入口都很稳，性价比极高（代表：<a href="https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY" target="_blank" rel="noopener noreferrer sponsored">快狸</a>、<a href="https://everett7623.kosingaff.com//#/?code=4PQnpXx6" target="_blank" rel="noopener noreferrer sponsored">可信云</a>）。</li>
         <li><strong>IPLC 专线机场</strong>：国际私用出租线路，点对点直接走运营商内网隧道出国，完全绕开拥堵的公网国际出口，延迟极低、抗干扰极强。</li>
-        <li><strong>IEPL 专线机场（2026 旗舰主流）</strong>：国际以太网专线，可以理解为 IPLC 的现代化升级版。同样走内网过境、无视晚高峰公网拥堵，而且带宽调度更灵活、多入口容灾更强（代表：<a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a>、<a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a>）。</li>
+        <li><strong>IEPL 专线机场（2026 旗舰主流）</strong>：国际以太网专线，可以理解为 IPLC 的现代化升级版。同样走内网过境、无视晚高峰公网拥堵，而且带宽调度更灵活、多入口容灾更强（代表：<a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a>、<a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a>）。</li>
       </ul>
 
       <h2>二、晚高峰（21:00）实测对比：专线到底值不值多花那 5-10 块钱？</h2>
@@ -83,7 +83,7 @@
 
       <h2>三、2026 晚高峰稳定机场与专线机场推荐</h2>
       <ol>
-        <li><strong><a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯（IEPL 专线首推）</a></strong>：深港/沪日 IEPL 独享专线，22 元/月起就能享受到一线专线的低延迟与 0 丢包体验，同时兼顾 <strong>光年梯加速器</strong> 游戏低延迟与原生 IP，综合性价比全场第一。</li>
+        <li><strong><a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯（IEPL 专线首推）</a></strong>：深港/沪日 IEPL 独享专线，22 元/月起就能享受到一线专线的低延迟与 0 丢包体验，同时兼顾 <strong>光年梯加速器</strong> 游戏低延迟与原生 IP，综合性价比全场第一。</li>
         <li><strong><a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云（大带宽专线优选）</a></strong>：广港/沪日专线 + 多线 BGP 冗余，晚高峰单线程带宽扎实，适合重度影音和远程协作。</li>
         <li><strong>速界（低延迟中转/游戏向）</strong>：针对日港新节点做了低延迟路由调校，配合 Clash TUN 模式打外服很跟手。</li>
       </ol>
@@ -116,7 +116,7 @@
 
       <h2>二、2026 AI 与流媒体解锁机场实测推荐</h2>
       <ol>
-        <li><strong><a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯（光年梯IP 原生/家宽池首推）</a></strong>：光年梯专门维护了一组高纯净度原生落地池，美西、日本、台湾、新加坡节点实测 ChatGPT、Claude、Gemini 全绿通过，几乎不弹人机验证；港台日新美全区解锁 Netflix 4K 非自制剧与 Disney+。</li>
+        <li><strong><a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯（光年梯IP 原生/家宽池首推）</a></strong>：光年梯专门维护了一组高纯净度原生落地池，美西、日本、台湾、新加坡节点实测 ChatGPT、Claude、Gemini 全绿通过，几乎不弹人机验证；港台日新美全区解锁 Netflix 4K 非自制剧与 Disney+。</li>
         <li><strong><a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a></strong>：流媒体解锁覆盖面广，YouTube 8K 与 Netflix 4K 晚高峰码率极稳，AI 节点分组清晰，非常适合家庭影音与日常 AI 办公。</li>
         <li><strong>边缘节点（TikTok / 跨境原生落地补充）</strong>：主打高纯净度边缘落地 IP 与冷门欧美地区节点，适合对特定国家 IP 有刚需的社媒运营与跨境玩家。</li>
         <li><strong><a href="https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY" target="_blank" rel="noopener noreferrer sponsored">快狸</a></strong>：18 元档里少见把 YouTube 4K、Netflix 和 ChatGPT 解锁都照顾得不错的性价比选手。</li>

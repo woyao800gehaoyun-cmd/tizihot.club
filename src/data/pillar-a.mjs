@@ -31,7 +31,7 @@ export const PILLAR_A = [
       <p>过去半年里，我在电信 500M、联通 300M 和移动 5G 环境下自费月付测试了 40 多家服务商，淘汰掉超售、跑路和脏 IP 严重的盘子后，最终留在 <a href="/airports/">2026 机场与梯子排行榜</a> 的核心推荐如下：</p>
 
       <h3>1. 光年梯（2026 年度首推 · 稳定梯子天花板）</h3>
-      <p>如果你不想在各种工具间来回折腾，想一步到位找到既能当日常 <strong>科学上网梯子</strong>、又能开 TUN 模式当游戏加速器、还能稳登 Claude 和 ChatGPT 的主力方案，<a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯（光年梯机场 / 光年梯VPN）</a> 是目前最省心的第一顺位。深港/沪日 IEPL 独享专线晚高峰实测延迟仅 28ms，峰值 680Mbps，而且原生 IP 池纯净度高达 98%。想看 90 天详细跑分可以移步 <a href="/blog/2026-guangnianti-vpn-review/">光年梯 90 天实测报告</a>。</p>
+      <p>如果你不想在各种工具间来回折腾，想一步到位找到既能当日常 <strong>科学上网梯子</strong>、又能开 TUN 模式当游戏加速器、还能稳登 Claude 和 ChatGPT 的主力方案，<a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯（光年梯机场 / 光年梯VPN）</a> 是目前最省心的第一顺位。深港/沪日 IEPL 独享专线晚高峰实测延迟仅 28ms，峰值 680Mbps，而且原生 IP 池纯净度高达 98%。想看 90 天详细跑分可以移步 <a href="/blog/2026-guangnianti-vpn-review/">光年梯 90 天实测报告</a>。</p>
 
       <h3>2. 极连云（第二顺位 · 大带宽专线主力）</h3>
       <p><a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a> 走的是广港/沪日专线配合多线 BGP 冗余，晚高峰单线程拉满 4K/8K 非常轻松，流媒体和 AI 解锁也稳，适合每个月流量消耗大、追求高可靠性的重度办公与影音用户。</p>
@@ -87,7 +87,7 @@ export const PILLAR_A = [
       <h2>二、2026 实测最好用的 Clash / sing-box / Hiddify 机场推荐</h2>
 
       <h3>1. 光年梯（Clash Verge / Mihomo 首推全能盘）</h3>
-      <p><a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a> 是目前对 Clash 生态适配最省心的一家。在后台点“一键导入 Clash”后，它会自动下发一套调校得非常干净的规则集：国内直连、香港/日本 IEPL 专线负责日常高速、美日原生 <strong>光年梯IP</strong> 单独划入 AI 策略组。实测在 Clash Verge Rev 里开启 TUN 模式打外服游戏、拉 GitHub 仓库，晚高峰延迟稳在 28ms 左右。详细 90 天数据见 <a href="/blog/2026-guangnianti-vpn-review/">光年梯实测报告</a>。</p>
+      <p><a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a> 是目前对 Clash 生态适配最省心的一家。在后台点“一键导入 Clash”后，它会自动下发一套调校得非常干净的规则集：国内直连、香港/日本 IEPL 专线负责日常高速、美日原生 <strong>光年梯IP</strong> 单独划入 AI 策略组。实测在 Clash Verge Rev 里开启 TUN 模式打外服游戏、拉 GitHub 仓库，晚高峰延迟稳在 28ms 左右。详细 90 天数据见 <a href="/blog/2026-guangnianti-vpn-review/">光年梯实测报告</a>。</p>
 
       <h3>2. 极连云（大流量 Clash 订阅优选）</h3>
       <p><a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a> 同样原生支持 Clash Meta / Mihomo 与 sing-box，多线 BGP 入口配合广港/沪日专线，在 Clash 测速面板里延迟非常齐整，不会出现一半超时一半飘红的情况。适合每天在电脑端高强度写代码、同步网盘、看 4K 视频的用户。</p>
@@ -139,7 +139,7 @@ export const PILLAR_A = [
 
       <h2>三、2026 实测推荐清单（全客户端一键兼容）</h2>
       <ol>
-        <li><strong>首选：<a href="https://Rumors.gntaff.com/#/?code=Mclks3w5" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a></strong> —— 后台同时提供小火箭一键导入、Stash/Surge 托管配置、圈 X 订阅和 v2rayN 通用订阅。实测在 iPhone 5G 切 Wi-Fi 环境下断线重连极快，晚高峰香港 IEPL 延迟 28ms，且原生 <strong>光年梯IP</strong> 在小火箭里直接就能稳登 ChatGPT App 和 Claude。</li>
+        <li><strong>首选：<a href="https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu" target="_blank" rel="noopener noreferrer sponsored">光年梯机场</a></strong> —— 后台同时提供小火箭一键导入、Stash/Surge 托管配置、圈 X 订阅和 v2rayN 通用订阅。实测在 iPhone 5G 切 Wi-Fi 环境下断线重连极快，晚高峰香港 IEPL 延迟 28ms，且原生 <strong>光年梯IP</strong> 在小火箭里直接就能稳登 ChatGPT App 和 Claude。</li>
         <li><strong>次选：<a href="https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr" target="_blank" rel="noopener noreferrer sponsored">极连云</a></strong> —— 节点命名规范、倍率透明，导进 v2rayN 和 Surge 非常清爽，晚高峰看 4K 视频和下载大文件表现稳健。</li>
         <li><strong>性价比首选：<a href="https://aolaiyun01.kuailiaff.com/#/?code=AFR8PsiY" target="_blank" rel="noopener noreferrer sponsored">快狸</a></strong> —— 18 元/月起，手机端用小火箭或 v2rayNG 跑 Hysteria2 节点在地铁、校园网等弱网环境下优势明显。</li>
         <li><strong>备用与细分：速界 / 边缘节点 / <a href="https://everett7623.kosingaff.com//#/?code=4PQnpXx6" target="_blank" rel="noopener noreferrer sponsored">可信云</a></strong> —— 全部支持通用订阅，可按游戏加速、边缘纯净 IP 或 16 元低价备用自由组合。</li>

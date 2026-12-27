@@ -23,7 +23,7 @@ export const AIRPORTS = [
       '支持按月灵活订阅，无强制年付套路'
     ],
     verdict: '如果你不想折腾三四个软件，只想找一个“白天稳如狗、晚上八点照样拉满 4K、顺带能稳登 Claude 和外贸后台”的主力梯子，光年梯是目前最省心的第一顺位。',
-    ctaUrl: 'https://Rumors.gntaff.com/#/?code=Mclks3w5',
+    ctaUrl: 'https://vip01.gntvipaff.cc/#/?code=3Nq3FpHu',
     ctaText: '前往光年梯官网',
     external: true,
     accent: '#FF4D00'
